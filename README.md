@@ -3,6 +3,8 @@
 A little browser tool that makes random 8x8 pixel art sprites to give you ideas when you're stuck. It fills a 10x10 grid with 100 sprites at a time. Each sprite gets an outline and a 4 colour palette.
 
 No install, no libraries, just open the html file.
+![A 10x10 grid of random 8x8 pixel art sprites](screenshot.png)
+
 
 ## Features
 
