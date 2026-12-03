@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sprite Inspiration</title>
+    <link rel="stylesheet" href="sprite_generator.css">
+  </head>
+
+  <body>
+    <h1>Sprite Inspiration</h1>
+
+    <!-- top buttons -->
+    <div class="toolbar">
+      <button id="regenerateButton">Regenerate (Space)</button>
+      <button id="saveGridButton">Save grid PNG</button>
+    </div>
+
+    <!-- settings -->
+    <div class="options">
+      <label>
+        <input type="checkbox" id="mirrorHorizontal" checked>
+        Mirrored horizontal
+      </label>
+      <label>
+        <input type="checkbox" id="mirrorVertical">
+        Mirrored vertical
+      </label>
+      <label>
+        <input type="checkbox" id="fullyRandom">
+        Fully random
+      </label>
+      <label>
+        Palettes
+        <select id="paletteChoice">
+          <option value="mixed" selected>Mixed</option>
+          <option value="presets">Presets only</option>
+          <option value="random">Random only</option>
+        </select>
+      </label>
+    </div>
+
+    <p class="hint">Click a sprite to make it bigger, shift+click to lock it. Locked sprites have an orange border and stay when you regenerate.</p>
+
+    <!-- the 10x10 grid gets drawn in here -->
+    <canvas id="grid"></canvas>
+
+    <!-- popup for the enlarged sprite, hidden until you click one -->
+    <div class="popup" id="popup">
+      <div class="popup-box">
+        <canvas id="bigCanvas" width="512" height="512"></canvas>
+        <p class="hint" id="paletteName"></p>
+        <div class="popup-buttons">
+          <button id="lockButton">Lock</button>
+          <button id="recolourButton">Reroll colours</button>
+          <button id="saveBigButton">Save PNG (256px)</button>
+          <button id="saveSmallButton">Save PNG (8px)</button>
+          <button id="closeButton">Close (Esc)</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="sprite_generator.js"></script>
+  </body>
+</html>
